@@ -1,0 +1,3 @@
+# ローカル専用のビルド/テスト補助スクリプト（GitHub には置かない）
+test-before-aapt2.sh
+test_logs_*/
